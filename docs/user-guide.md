@@ -64,6 +64,7 @@ To take the easiest route, follow these steps:
 ```text
 Use the publish-your-website skill and help me put my website online. 
 ```text
+
 **Option B: Follow the guide step-by-step.** Start with Part 0 and use this guide like a checklist.
 
 **Note:** If you get stuck at any time during this process, check the [Troubleshooting](#troubleshooting) section for guidance on how to use Claude to fix the issue. 
