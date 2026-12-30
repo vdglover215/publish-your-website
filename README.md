@@ -1,6 +1,6 @@
 # Publish Your Website: Claude Skill and User Guide
 
-I wrote this skill and user guide to help non-technical people to publish a website with Claude Code, Git, GitHub, and Cloudflare. They cover the same process for two readers: an AI assistant and a person. 
+I wrote this skill and user guide to help non-technical people publish a website with Claude Code, Git, GitHub, and Cloudflare. They cover the same process for two readers: an AI assistant and a person. 
 
 ## What's here
 
