@@ -95,7 +95,7 @@ If you’ve never used Git on your Mac, you’ll be asked to install "developer 
 **Message to send:**
 
 ```text
-Check whether Git works on this computer by running git \--version. If a box 
+Check whether Git works on this computer by running git --version. If a box 
 appears asking to install developer tools, tell me exactly what to click. 
 ```
 - [ ] **0.5** If a box appears that says **The "git" command requires the command line developer tools**, click ***Install***, then ***Agree***.  
@@ -128,7 +128,7 @@ exactly what to click. Then tell me when I need to close and reopen Claude.
 **Message to send:**
 
 ```text
-I'm back. Run git \--version and tell me the result.
+I'm back. Run git --version and tell me the result.
 ```
 
 - If winget is not found, or Claude cannot install Git, download it yourself from [git-scm.com/install/windows](https://git-scm.com/install/windows), open the file and click through the installer with the default choices. Then repeat 0.9 and 0.10.  
@@ -169,7 +169,7 @@ and tell me exactly what to do. Do not ask me for a password or a token.
 
 - [ ] **2.2** Approve Claude's requests as they appear. This is normal; Claude is checking your computer and installing a small, free GitHub tool.  
   - On a Mac, if a box appears asking to install developer tools, go back and complete Part 0\.   
-  - On Windows, if you’re asked **Do you want to allow this app to make changes to your device?**, click ***Yes***. It is the GitHub tool installing.\.  
+  - On Windows, if you’re asked **Do you want to allow this app to make changes to your device?**, click ***Yes***. It is the GitHub tool installing. 
 - [ ] **2.3** Claude shows you a one-time code that looks like **ABCD-1234**. Copy it.  
 - [ ] **2.4** Open [github.com/login/device](https://github.com/login/device).
 
@@ -256,7 +256,7 @@ This section describes how to update your live website by telling Claude what to
 **Message to send:**
 
 ```text
-Change \[the headline of my page\] to \[your new words\]. Show me the preview first. 
+Change [the headline of my page] to [your new words]. Show me the preview first. 
 When I say "publish," send the change to GitHub so my live website updates. 
 ```
 
@@ -289,7 +289,7 @@ If you run into an issue during this setup process, send the following message t
 
 ```text
 I am following a guide to publish my website with GitHub and Cloudflare. 
-I am stuck at step \[number\]. Here is a screenshot. Explain in plain 
+I am stuck at step [number]. Here is a screenshot. Explain in plain 
 words what is wrong, then fix it or tell me exactly what to click. 
 ```
 
@@ -304,7 +304,7 @@ Some common issues:
 
 **Can anyone see my files on GitHub?** No. The repository is private. Only the finished website is public.
 
-**What does it cost?** Nothing for GitHub and for hosting on Cloudflare. A web address of your own costs a yearly fee, and is optional.
+**What does it cost?** You need a paid Claude plan. GitHub and Cloudflare hosting are free. A custom domain (web address) costs a yearly fee but is optional.
 
 **What if I stop paying for Claude?** Your website stays online. You only lose Claude's help with changes.
 
