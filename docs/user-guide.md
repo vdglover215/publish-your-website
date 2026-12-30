@@ -32,7 +32,7 @@ You’ll use Claude for everything else.
 - **Prep work:** Part 0 is where you’ll install Git. It will take up to 30 minutes.   
 - **Setup:** Parts 1-6 will take approximately 40 minutes. 
 
-**Cost:** Nothing; GitHub and Cloudflare are free.
+**Cost:** A paid subscription to Claude. GitHub and Cloudflare are free.
 
 ## **Important Guardrails**
 
@@ -59,10 +59,11 @@ To take the easiest route, follow these steps:
 
 - [ ] **A.3** Open the ***Code*** tab, start a new session, choose your website folder (or create a folder for your placeholder page if you have no website yet), and send this message:
 
-| Message to send |
-| :---- |
-| Use the publish-your-website skill and help me put my website online. |
+**Message to send:**
 
+```text
+Use the publish-your-website skill and help me put my website online. 
+```text
 **Option B: Follow the guide step-by-step.** Start with Part 0 and use this guide like a checklist.
 
 **Note:** If you get stuck at any time during this process, check the [Troubleshooting](#troubleshooting) section for guidance on how to use Claude to fix the issue. 
@@ -77,7 +78,7 @@ This section helps you get everything ready to publish your website.
 - [ ] **0.2** Choose the folder that holds your website information (or download your site and place it into its own folder).  
   - Only your website files should be sent to GitHub and made public.   
   - If your website sits among other files, such as notes or client documents, Claude will move it into its own folder in Part 3 first.  
-  - **No website yet?** Skip this step. In Part 3, Claude creates a folder and simple placeholder page for you.  
+  - **No website yet?** Skip 0.2 and 0.3. In Part 3, Claude creates a folder and a simple placeholder page for you.  
 - [ ] **0.3** Check that your page opens in Claude's preview and looks the way you want. Fix it before moving forward.
 
 ### **Install Git**
@@ -90,10 +91,11 @@ If you’ve never used Git on your Mac, you’ll be asked to install "developer 
 
 - [ ] **0.4** In the ***Code*** tab, send this message:
 
-| Message to send |
-| :---- |
-| Check whether Git works on this computer by running git \--version. If a box appears asking to install developer tools, tell me exactly what to click. |
+**Message to send:**
 
+```text
+Check whether Git works on this computer by running git \--version. If a box appears asking to install developer tools, tell me exactly what to click. 
+```
 - [ ] **0.5** If a box appears that says **The "git" command requires the command line developer tools**, click ***Install***, then ***Agree***.  
   - **Warning:** Do not click ***Get Xcode***. It is a much larger download you don’t need.  
   - Keep your Mac awake and online until it says the software was installed.  
@@ -106,10 +108,11 @@ If you’ve never used Git on your Mac, you’ll be asked to install "developer 
 
 - [ ] **0.7** In the ***Code*** tab, send this message:
 
-| Message to send |
-| :---- |
-| Check whether Git for Windows and the GitHub command-line tool (gh) are installed. Install whichever is missing with winget, or both at the same time, and tell me exactly what to click. Then tell me when I need to close and reopen Claude. |
+**Message to send:**
 
+```text
+Check whether Git for Windows and the GitHub command-line tool (gh) are installed. Install whichever is missing with winget, or both at the same time, and tell me exactly what to click. Then tell me when I need to close and reopen Claude. 
+```text
 - [ ] **0.8** If Windows asks **Do you want to allow this app to make changes to your device?**, click ***Yes***. It may ask twice, once for Git and once for the GitHub tool.
 
   **Warning:** click ***Yes*** only when Claude has just told you it is installing something. Click ***No*** if you did not expect the box.
@@ -117,16 +120,17 @@ If you’ve never used Git on your Mac, you’ll be asked to install "developer 
 - [ ] **0.9** When Claude says the install is finished, restart the app, as Windows only sees new tools after the app restarts. Open ***Code*** and choose your folder.   
 - [ ] **0.10** Send this message:
 
-| Message to send |
-| :---- |
-| I'm back. Run git \--version and tell me the result. |
+**Message to send:**
 
+```text
+I'm back. Run git \--version and tell me the result.
+```text
 - If winget is not found, or Claude cannot install Git, download it yourself from [git-scm.com/install/windows](https://git-scm.com/install/windows), open the file and click through the installer with the default choices. Then repeat 0.9 and 0.10.  
 - If Claude replies with a version, for example **git version 2.39**, Git is ready.
 
 ## **Part 1: Create Your GitHub Account**
 
-In this step, you’ll sign in to GitHub.
+In this step, you’ll create a GitHub account.
 
 **Already have a GitHub account?** Sign in at [github.com](https://github.com) and skip to Part 2\.
 
@@ -146,13 +150,14 @@ By following these steps, you’ll allow Claude to send files to your GitHub acc
 
 - [ ] **2.1** In the ***Code*** tab, with your site folder open, send this message:
 
-| Message to send |
-| :---- |
-| I want to publish my website through GitHub. Check whether the GitHub command-line tool (gh) is installed. If it is missing, install it in the simplest way (on a Mac without needing an administrator password, on Windows with winget). Then sign me in to GitHub using the browser method, and make sure Git itself can send files with that sign in. Show me the one-time code and tell me exactly what to do. Do not ask me for a password or a token. |
+**Message to send:**
 
+```text
+I want to publish my website through GitHub. Check whether the GitHub command-line tool (gh) is installed. If it is missing, install it in the simplest way (on a Mac without needing an administrator password, on Windows with winget). Then sign me in to GitHub using the browser method, and make sure Git itself can send files with that sign-in. Show me the one-time code and tell me exactly what to do. Do not ask me for a password or a token.
+```text
 - [ ] **2.2** Approve Claude's requests as they appear. This is normal; Claude is checking your computer and installing a small, free GitHub tool.  
   - On a Mac, if a box appears asking to install developer tools, go back and complete Part 0\.   
-  - On Windows, if you’re asked **Do you want to allow this app to make changes to your device?** it is the GitHub tool installing. Go back and complete Part 0\.  
+  - On Windows, if you’re asked **Do you want to allow this app to make changes to your device?**, click ***Yes***. It is the GitHub tool installing.\.  
 - [ ] **2.3** Claude shows you a one-time code that looks like **ABCD-1234**. Copy it.  
 - [ ] **2.4** Open [github.com/login/device](https://github.com/login/device).
 
@@ -167,10 +172,11 @@ Follow these steps to put your site in a private GitHub repository (a folder on 
 
 - [ ] **3.1** Send this message:
 
-| Message to send |
-| :---- |
-| Prepare this site to be hosted on Cloudflare Workers as a static site, and add the configuration it needs. If I do not have a website yet, first create a folder called “website” with a simple placeholder page (a heading and short lorem ipsum text) and publish that. Publish only my website files. If my website sits among other files, tell me and move it into its own folder, but ask me before you move anything. Create a private GitHub repository from that folder and push it there. Never upload passwords, keys, or secret files. When done, tell me the link to the repository, the exact project name to type in Cloudflare, and the exact settings to enter there. Use only lowercase letters, numbers and dashes in the name. |
+**Message to send:**
 
+```text
+Prepare this site to be hosted on Cloudflare Workers as a static site, and add the configuration it needs. If I do not have a website yet, first create a folder called “website” with a simple placeholder page (a heading and short lorem ipsum text) and publish that. Publish only my website files. If my website sits among other files, tell me and move it into its own folder, but ask me before you move anything. Create a private GitHub repository from that folder and push it there. Never upload passwords, keys, or secret files. When done, tell me the link to the repository, the exact project name to type in Cloudflare, and the exact settings to enter there. Use only lowercase letters, numbers and dashes in the name. 
+```text
 - [ ] **3.2** Approve Claude's requests. Claude may ask permission to create the repository and to send files. Approve both.  
 - [ ] **3.3** Open the repository link Claude gives you. You should see your site files.
 
@@ -216,7 +222,7 @@ To verify that your site is now live, follow these steps.
 
 ### **Your own web address (Do this before you promote the site)**
 
-Your site works at its **.workers.dev** link, which Cloudflare recommends for personal or hobby projects. However, you’ll want a custom web address (domain) like yourname.com for a business. Cloudflare also says they may change a workers.dev name with short notice, so you’ll want to avoid that headache. This guide is not intended to recommend a domain service or provide the how to steps to obtain a domain. You can use Claude or another AI tool for that. 
+Your site works at its **.workers.dev** link, which Cloudflare recommends for personal or hobby projects. However, you’ll want a custom web address (domain) like yourname.com for a business. Cloudflare also says they may change a workers.dev name with short notice, so you’ll want to avoid that headache. This guide is not intended to recommend a domain service or provide the how-to steps to obtain a domain. You can use Claude or another AI tool for that. 
 
 If you have a domain and your email already runs on it, tell Claude before changing anything and ask it to check that your email keeps working. 
 
@@ -226,10 +232,11 @@ This section describes how to update your live website by telling Claude what to
 
 - [ ] **6.1** In the ***Code*** tab, send the following message (replace the words in brackets with a small change you want to see):
 
-| Message to send |
-| :---- |
-| Change \[the headline of my page\] to \[your new words\]. Show me the preview first. When I say "publish," send the change to GitHub so my live website updates. |
+**Message to send:**
 
+```text
+Change \[the headline of my page\] to \[your new words\]. Show me the preview first. When I say "publish," send the change to GitHub so my live website updates. 
+```text
 - [ ] **6.2** Look at the preview. If you like it, write: **Publish**.  
 - [ ] **6.3** Wait one minute. Refresh your **.workers.dev** page. The change is live.
 
@@ -237,10 +244,11 @@ This section describes how to update your live website by telling Claude what to
 
 - [ ] **6.4** Send this message so Claude remembers how to publish in all future chats:
 
-| Message to send |
-| :---- |
-| Save these publishing rules in the instructions file (CLAUDE.md) of the folder I have open now. Write down exactly which folder my website lives in. It is stored in a private GitHub repository and hosted on Cloudflare. After I approve a change, commit it and push it to GitHub. Cloudflare will publish it automatically. Always show me the change first. Never upload passwords, keys, or secret files. |
+**Message to send:**
 
+```text
+Save these publishing rules in the instructions file (CLAUDE.md) of the folder I have open now. Write down exactly which folder my website lives in. It is stored in a private GitHub repository and hosted on Cloudflare. After I approve a change, commit it and push it to GitHub. Cloudflare will publish it automatically. Always show me the change first. Never upload passwords, keys, or secret files.
+```text
 In the future, to change your website, tell Claude what to change, check the preview, and tell it to ***Publish***. 
 
 If you started with the placeholder, build your real website in the same **website** folder, and it replaces the placeholder at the same link. You do not need to open GitHub or Cloudflare again.
@@ -249,10 +257,11 @@ If you started with the placeholder, build your real website in the same **websi
 
 If you run into an issue during this setup process, send the following message to Claude, with a screenshot of your screen attached:
 
-| Message to send |
-| :---- |
-| I am following a guide to publish my website with GitHub and Cloudflare. I am stuck at step \[number\]. Here is a screenshot. Explain in plain words what is wrong, then fix it or tell me exactly what to click. |
+**Message to send:**
 
+```text
+I am following a guide to publish my website with GitHub and Cloudflare. I am stuck at step \[number\]. Here is a screenshot. Explain in plain words what is wrong, then fix it or tell me exactly what to click. 
+```text
 Some common issues:
 
 - **The one-time code expired.** Ask Claude for a new one.  
