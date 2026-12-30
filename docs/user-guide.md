@@ -95,7 +95,8 @@ If you’ve never used Git on your Mac, you’ll be asked to install "developer 
 **Message to send:**
 
 ```text
-Check whether Git works on this computer by running git \--version. If a box appears asking to install developer tools, tell me exactly what to click. 
+Check whether Git works on this computer by running git \--version. If a box 
+appears asking to install developer tools, tell me exactly what to click. 
 ```
 - [ ] **0.5** If a box appears that says **The "git" command requires the command line developer tools**, click ***Install***, then ***Agree***.  
   - **Warning:** Do not click ***Get Xcode***. It is a much larger download you don’t need.  
@@ -186,7 +187,15 @@ Follow these steps to put your site in a private GitHub repository (a folder on 
 **Message to send:**
 
 ```text
-Prepare this site to be hosted on Cloudflare Workers as a static site, and add the configuration it needs. If I do not have a website yet, first create a folder called “website” with a simple placeholder page (a heading and short lorem ipsum text) and publish that. Publish only my website files. If my website sits among other files, tell me and move it into its own folder, but ask me before you move anything. Create a private GitHub repository from that folder and push it there. Never upload passwords, keys, or secret files. When done, tell me the link to the repository, the exact project name to type in Cloudflare, and the exact settings to enter there. Use only lowercase letters, numbers and dashes in the name. 
+Prepare this site to be hosted on Cloudflare Workers as a static site, and add 
+the configuration it needs. If I do not have a website yet, first create a folder 
+called “website” with a simple placeholder page (a heading and short lorem ipsum 
+text) and publish that. Publish only my website files. If my website sits among 
+other files, tell me and move it into its own folder, but ask me before you move 
+anything. Create a private GitHub repository from that folder and push it there. 
+Never upload passwords, keys, or secret files. When done, tell me the link to the 
+repository, the exact project name to type in Cloudflare, and the exact settings 
+to enter there. Use only lowercase letters, numbers, and dashes in the name. 
 ```
 
 - [ ] **3.2** Approve Claude's requests. Claude may ask permission to create the repository and to send files. Approve both.  
@@ -247,7 +256,8 @@ This section describes how to update your live website by telling Claude what to
 **Message to send:**
 
 ```text
-Change \[the headline of my page\] to \[your new words\]. Show me the preview first. When I say "publish," send the change to GitHub so my live website updates. 
+Change \[the headline of my page\] to \[your new words\]. Show me the preview first. 
+When I say "publish," send the change to GitHub so my live website updates. 
 ```
 
 - [ ] **6.2** Look at the preview. If you like it, write: **Publish**.  
@@ -260,7 +270,11 @@ Change \[the headline of my page\] to \[your new words\]. Show me the preview fi
 **Message to send:**
 
 ```text
-Save these publishing rules in the instructions file (CLAUDE.md) of the folder I have open now. Write down exactly which folder my website lives in. It is stored in a private GitHub repository and hosted on Cloudflare. After I approve a change, commit it and push it to GitHub. Cloudflare will publish it automatically. Always show me the change first. Never upload passwords, keys, or secret files.
+Save these publishing rules in the instructions file (CLAUDE.md) of the folder 
+I have open now. Write down exactly which folder my website lives in. It is 
+stored in a private GitHub repository and hosted on Cloudflare. After I approve 
+a change, commit it and push it to GitHub. Cloudflare will publish it automatically. 
+Always show me the change first. Never upload passwords, keys, or secret files.
 ```
 
 In the future, to change your website, tell Claude what to change, check the preview, and tell it to ***Publish***. 
@@ -274,7 +288,9 @@ If you run into an issue during this setup process, send the following message t
 **Message to send:**
 
 ```text
-I am following a guide to publish my website with GitHub and Cloudflare. I am stuck at step \[number\]. Here is a screenshot. Explain in plain words what is wrong, then fix it or tell me exactly what to click. 
+I am following a guide to publish my website with GitHub and Cloudflare. 
+I am stuck at step \[number\]. Here is a screenshot. Explain in plain 
+words what is wrong, then fix it or tell me exactly what to click. 
 ```
 
 Some common issues:
@@ -290,7 +306,7 @@ Some common issues:
 
 **What does it cost?** Nothing for GitHub and for hosting on Cloudflare. A web address of your own costs a yearly fee, and is optional.
 
-**What if I stop paying for Claude?** Your website stays online. You only lose Claude's help to change it.
+**What if I stop paying for Claude?** Your website stays online. You only lose Claude's help with changes.
 
 **Can I use a different host?** Yes, but check its rules before you do. Some free hosts forbid business use.
 
