@@ -112,7 +112,9 @@ Check whether Git works on this computer by running git \--version. If a box app
 **Message to send:**
 
 ```text
-Check whether Git for Windows and the GitHub command-line tool (gh) are installed. Install whichever is missing with winget, or both at the same time, and tell me exactly what to click. Then tell me when I need to close and reopen Claude. 
+Check whether Git for Windows and the GitHub command-line tool (gh) are installed. 
+Install whichever is missing with winget, or both at the same time, and tell me 
+exactly what to click. Then tell me when I need to close and reopen Claude. 
 ```
 
 - [ ] **0.8** If Windows asks **Do you want to allow this app to make changes to your device?**, click ***Yes***. It may ask twice, once for Git and once for the GitHub tool.
@@ -156,7 +158,12 @@ By following these steps, you’ll allow Claude to send files to your GitHub acc
 **Message to send:**
 
 ```text
-I want to publish my website through GitHub. Check whether the GitHub command-line tool (gh) is installed. If it is missing, install it in the simplest way (on a Mac without needing an administrator password, on Windows with winget). Then sign me in to GitHub using the browser method, and make sure Git itself can send files with that sign-in. Show me the one-time code and tell me exactly what to do. Do not ask me for a password or a token.
+I want to publish my website through GitHub. Check whether the GitHub 
+command-line tool (gh) is installed. If it is missing, install it in the 
+simplest way (on a Mac without needing an administrator password, on Windows 
+with winget). Then sign me in to GitHub using the browser method, and make 
+sure Git itself can send files with that sign-in. Show me the one-time code 
+and tell me exactly what to do. Do not ask me for a password or a token.
 ```
 
 - [ ] **2.2** Approve Claude's requests as they appear. This is normal; Claude is checking your computer and installing a small, free GitHub tool.  
